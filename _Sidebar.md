@@ -1,0 +1,5 @@
+# [Home](https://github.com/dtlnor/MonsterHunterWildsModding/wiki)
+
+# Getting Started
+   * [Tool Collection](https://github.com/dtlnor/MonsterHunterWildsModding/wiki/Tool-Collection)
+   * [Extracting Game Files](https://github.com/dtlnor/MonsterHunterWildsModding/wiki/Extracting-Game-Files)
