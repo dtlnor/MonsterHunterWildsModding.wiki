@@ -1,5 +1,5 @@
 ## Introduction
-Monster Hunter Wilds stores it's files inside the Capcom proprietery **.pak** format. RETool can be used to extract these .pak files. The pak files do not contain file paths, only hashes. Therefore a list file containing file paths is required in conjunction with RE Tool in order to extract files.
+Monster Hunter Wilds stores it's files inside the Capcom proprietery **.pak** format. ree-pak-rs can be used to extract these .pak files. The pak files do not contain file paths, only hashes. Therefore a list file containing file paths is required in conjunction with ree-pak-rs in order to extract files.
 
 ## Requirements
 Download **ree-pak-rs_with_filelist.zip** from the [ree-pak-rs](https://github.com/eigeen/ree-pak-rs/releases) page.
@@ -26,7 +26,7 @@ Then drag all the pak you want to extract into **Pak Files** box, and press **Re
 Tick the folder / files you want to extract. Then press **Extract**.  
 This will extract all files from the pak file, requiring over 40 GB of storage.
 
-To save space, you can enter keywords (file extensions etc.) that you want to filter use **Filter**.
+To save space, you can enter keywords (file extensions etc.) that you want to filter in the **Filter** box.
 
 ## Important Info
 
