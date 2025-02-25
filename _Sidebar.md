@@ -8,3 +8,4 @@
 # IDs
 
   * [Monster IDs](https://github.com/dtlnor/MonsterHunterWildsModding/wiki/Monster-IDs)
+  * [Skill IDs](https://github.com/dtlnor/MonsterHunterWildsModding/wiki/Skill-IDs)
