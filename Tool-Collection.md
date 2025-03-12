@@ -17,6 +17,7 @@
 ### Texture Tools
 | Tool | Description | Platforms | Credit |
 | --- | ----------- | ----------- | ------ |
+| [MHWs Tex Chopper](https://github.com/AsteriskAmpersand/MHWs_Tex_Chopper/releases) | A Python library and application for converting from MH Wilds textures to DDS and back. | PC | AsteriskAmpersand [and others](https://github.com/AsteriskAmpersand/MHWs_Tex_Chopper#readme)
 | [RE Mesh Editor](https://github.com/NSACloud/RE-Mesh-Editor) | An addon for Blender that allows for importing and exporting of Monster Hunter Wilds mesh files (.mesh) and tex files (.tex). | Switch & PC | NSA Cloud
 | [MDF Manager](https://github.com/Silvris/MDF-Manager/releases) | A GUI application for editing and manipulating RE Engine material files (*.mdf2) | All platforms | Silvris [and others](https://github.com/Silvris/MDF-Manager#readme)
 | [Intel DDS Plugin for Photoshop](https://software.intel.com/content/www/us/en/develop/articles/intel-texture-works-plugin.html) | Required to edit .dds files in Photoshop. | All platforms | Intel
