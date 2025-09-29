@@ -18,8 +18,8 @@ C:\Program Files (x86)\Steam\steamapps\common\MonsterHunterWilds\dlc\re_dlc_stm_
     ree-path-searcher.exe --pak-list ree-path-search.txt --dmp MonsterHunterWilds.dmp
     ```
 
-4. Get `output.list` and `output_raw.list`.
-    You might want to do some brute force search base on the `output_raw.list` (with Ando's [tutoral](https://gist.github.com/Andoryuuta/2b60053ffa15d50312821a46b93598ee) to get the file extension).
+4. Get `output.list` and `output_raw.list`.  
+    You might want to do some brute force search base on the `output_raw.list` (with Ando's [tutoral](https://gist.github.com/Andoryuuta/2b60053ffa15d50312821a46b93598ee) to get the file extension).  
     Or just use the `output.list` which should contain almost all important files you need.
 
 > [!IMPORTANT]  
