@@ -2,16 +2,16 @@
 
 2. create `ree-path-search.txt` to include all the files.  
 Sample Content of txt:
-```
-C:\Program Files (x86)\Steam\steamapps\common\MonsterHunterWilds\re_chunk_000.pak
-C:\Program Files (x86)\Steam\steamapps\common\MonsterHunterWilds\re_chunk_000.pak.sub_000.pak
-C:\Program Files (x86)\Steam\steamapps\common\MonsterHunterWilds\re_chunk_000.pak.patch_001.pak
-C:\Program Files (x86)\Steam\steamapps\common\MonsterHunterWilds\re_chunk_000.pak.sub_000.pak.patch_001.pak
-C:\Program Files (x86)\Steam\steamapps\common\MonsterHunterWilds\re_chunk_000.pak.patch_002.pak
-C:\Program Files (x86)\Steam\steamapps\common\MonsterHunterWilds\re_chunk_000.pak.sub_000.pak.patch_002.pak
-C:\Program Files (x86)\Steam\steamapps\common\MonsterHunterWilds\dlc\re_dlc_stm_3308900.pak
-C:\Program Files (x86)\Steam\steamapps\common\MonsterHunterWilds\dlc\re_dlc_stm_3308900.pak.sub_000.pak
-```
+    ```
+    C:\Program Files (x86)\Steam\steamapps\common\MonsterHunterWilds\re_chunk_000.pak
+    C:\Program Files (x86)\Steam\steamapps\common\MonsterHunterWilds\re_chunk_000.pak.sub_000.pak
+    C:\Program Files (x86)\Steam\steamapps\common\MonsterHunterWilds\re_chunk_000.pak.patch_001.pak
+    C:\Program Files (x86)\Steam\steamapps\common\MonsterHunterWilds\re_chunk_000.pak.sub_000.pak.patch_001.pak
+    C:\Program Files (x86)\Steam\steamapps\common\MonsterHunterWilds\re_chunk_000.pak.patch_002.pak
+    C:\Program Files (x86)\Steam\steamapps\common\MonsterHunterWilds\re_chunk_000.pak.sub_000.pak.patch_002.pak
+    C:\Program Files (x86)\Steam\steamapps\common\MonsterHunterWilds\dlc\re_dlc_stm_3308900.pak
+    C:\Program Files (x86)\Steam\steamapps\common\MonsterHunterWilds\dlc\re_dlc_stm_3308900.pak.sub_000.pak
+    ```
 
 3. grab the [ree-path-searcher](https://github.com/eigeen/ree-path-searcher) and run:
     ```
