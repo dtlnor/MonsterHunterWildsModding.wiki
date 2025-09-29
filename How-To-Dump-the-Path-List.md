@@ -1,6 +1,6 @@
 1. Use [ProcessExplorer](https://learn.microsoft.com/en-us/sysinternals/downloads/process-explorer) to dump a full dump.
 
-2. create `ree-path-search.txt` to include all the files.
+2. create `ree-path-search.txt` to include all the files.  
 Sample Content of txt:
 ```
 C:\Program Files (x86)\Steam\steamapps\common\MonsterHunterWilds\re_chunk_000.pak
