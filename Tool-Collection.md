@@ -1,7 +1,7 @@
 ### Essential Tools
 | Tool | Description | Platforms | Credit |
 | --- | ----------- | ----------- | ------ |
-| [ree-pak-rs](https://github.com/eigeen/ree-pak-rs/releases) | Tool for unpacking `.pak` containers. Requires [mhwilds.list](https://github.com/dtlnor/MonsterHunterWildsModding/tree/main/files) file. | All platforms | eigeen
+| [ree-pak-gui](https://github.com/eigeen/ree-pak-gui/releases) | Tool for unpacking / repacking `.pak` containers. You can download `MHWs_STM_Release.list` inside the app. Or get it from [MHWs_STM_Release.list](https://github.com/Ekey/REE.PAK.Tool/blob/main/Projects/MHWs_STM_Release.list) | All platforms | eigeen
 | [mhwilds.list](https://github.com/dtlnor/MonsterHunterWildsModding/tree/main/files) | Up to date file list for use with RE Tool. See [guide](https://github.com/dtlnor/MonsterHunterWildsModding/wiki/Extracting-Game-Files) for how to unpack .pak files using a list file. | PC | Ando, dtlnor
 | [RE Tool](https://github.com/mhvuze/MonsterHunterWildsModding/raw/main/files/REtool.exe) | Tool for unpacking `.pak` containers. Requires [mhwilds.list](https://github.com/dtlnor/MonsterHunterWildsModding/tree/main/files) file. This link is a custom version of RE Tool with pak and quest file decryption support by dtlnor. | Switch & PC | FluffyQuack, Ekey, dtlnor
 | [Fluffy Manager](https://residentevilmodding.boards.net/thread/507/fluffy-manager-5000) | Mod manager that allows for patching the game using loose files. Also allows for hot reloading of files via the natives folder. | PC | FluffyQuack
@@ -34,6 +34,7 @@
 | [010 Editor](https://www.sweetscape.com/010editor/) | General purpose hex editor that supports binary file templates. | All Platforms| SweetScape
 | [RE_RSZ 010 Template](https://github.com/dtlnor/RE_RSZ/tree/MHWilds) | An 010 Editor template for parsing the RSZ sections found within many files in RE Engine games. | PC (Switch mileage may vary) | alphaZomega, Darkness, praydog, dtlnor
 | [RE Editor](https://github.com/Synthlight/RE-Editor/releases) | An editor for .user.3 files. | PC | LordGregory
+| [REE Content Editor](https://github.com/kagenocookie/REE-Content-Editor) | A new editor for the most of asset files. | PC | kagenocookie, SilverEzredes, NSACloud
 
 ### Other Tools
 | Tool | Description | Platforms | Credit |
